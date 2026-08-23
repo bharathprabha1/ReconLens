@@ -1,0 +1,3 @@
+# Placeholder only. Service definitions will be added in a later setup step.
+# Planned: PostgreSQL, FastAPI backend, React frontend. Redis only if justified.
+services: {}
