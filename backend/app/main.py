@@ -1,4 +1,16 @@
-"""ReconLens backend entrypoint.
+from fastapi import FastAPI
 
-Package placeholder only. No API, database, or business logic is implemented here yet.
-"""
+app = FastAPI(
+    title="ReconLens",
+    description="AI-powered settlement intelligence and reconciliation platform",
+    version="0.1.0",
+)
+
+
+@app.get("/health")
+def health_check():
+    return {
+        "status": "ok",
+        "service": "ReconLens",
+        "version": "0.1.0",
+    }
