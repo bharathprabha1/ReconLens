@@ -3,6 +3,7 @@ from app.models.merchant import Merchant
 from app.models.payment import Payment
 from app.models.refund import Refund
 from app.models.settlement import Settlement
+from app.models.settlement_entry import SettlementEntry
 
 __all__ = [
     "Base",
@@ -10,4 +11,5 @@ __all__ = [
     "Payment",
     "Refund",
     "Settlement",
+    "SettlementEntry",
 ]
