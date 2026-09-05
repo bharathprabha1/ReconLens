@@ -1,0 +1,4 @@
+﻿record_type,external_id,merchant_id,amount,currency,transaction_date,reference_id,description
+payment,INT-001,1,100.00,INR,2026-08-25,REF-001,Payment
+payment,INT-002,1,250.00,INR,2026-08-25,,Payment without reference
+payment,INT-003,1,500.00,INR,2026-08-25,REF-003,Unmatched payment

@@ -1,0 +1,4 @@
+﻿record_type,external_id,merchant_id,amount,currency,transaction_date,reference_id,description
+settlement,EXT-001,1,100.00,INR,2026-08-25,REF-001,Settlement
+settlement,EXT-002,1,250.00,INR,2026-08-26,,Settlement by amount and date tolerance
+settlement,EXT-003,1,700.00,INR,2026-08-25,REF-999,Different transaction

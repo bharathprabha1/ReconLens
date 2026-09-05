@@ -1,0 +1,6 @@
+﻿external_id,merchant_id,amount,currency,transaction_date,reference_id,description
+PAY-001,1,1000.00,INR,2026-09-01,REF-001,Successful payment
+PAY-002,1,2500.00,INR,2026-09-01,REF-002,Successful payment
+PAY-003,1,750.00,INR,2026-09-01,REF-003,Payment awaiting settlement
+PAY-004,1,1200.00,INR,2026-09-02,REF-004,Successful payment
+PAY-005,1,500.00,INR,2026-09-02,REF-005,Refund-related payment

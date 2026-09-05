@@ -1,0 +1,6 @@
+﻿external_id,merchant_id,amount,currency,transaction_date,reference_id,description
+SET-001,1,1000.00,INR,2026-09-01,REF-001,Settled successfully
+SET-002,1,2500.00,INR,2026-09-01,REF-002,Settled successfully
+SET-003,1,999.00,INR,2026-09-01,REF-999,Amount mismatch
+SET-004,1,1200.00,INR,2026-09-02,REF-004,Settled successfully
+SET-005,1,500.00,INR,2026-09-02,REF-005,Refund-related settlement

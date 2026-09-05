@@ -1,0 +1,61 @@
+external_id,merchant_id,amount,currency,transaction_date,reference_id,description
+SET-001,1,600.00,INR,2026-09-01,REF-001,Settlement received
+SET-002,2,700.00,INR,2026-09-02,REF-002,Settlement received
+SET-003,3,800.00,INR,2026-09-03,REF-003,Settlement received
+SET-004,4,900.00,INR,2026-09-04,REF-004,Settlement received
+SET-005,5,1000.00,INR,2026-09-05,REF-005,Settlement received
+SET-006,1,1100.00,INR,2026-09-01,REF-006,Settlement received
+SET-007,2,1200.00,INR,2026-09-02,REF-007,Settlement received
+SET-008,3,1300.00,INR,2026-09-03,REF-008,Settlement received
+SET-009,4,1400.00,INR,2026-09-04,REF-009,Settlement received
+SET-010,5,500.00,INR,2026-09-05,REF-010,Settlement received
+SET-011,1,600.00,INR,2026-09-01,REF-011,Settlement received
+SET-012,2,700.00,INR,2026-09-02,REF-012,Settlement received
+SET-013,3,800.00,INR,2026-09-03,REF-013,Settlement received
+SET-014,4,900.00,INR,2026-09-04,REF-014,Settlement received
+SET-015,5,1000.00,INR,2026-09-05,REF-015,Settlement received
+SET-016,1,1100.00,INR,2026-09-01,REF-016,Settlement received
+SET-017,2,1200.00,INR,2026-09-02,REF-017,Settlement received
+SET-018,3,1300.00,INR,2026-09-03,REF-018,Settlement received
+SET-019,4,1400.00,INR,2026-09-04,REF-019,Settlement received
+SET-020,5,500.00,INR,2026-09-05,REF-020,Settlement received
+SET-021,1,600.00,INR,2026-09-01,REF-021,Settlement received
+SET-022,2,700.00,INR,2026-09-02,REF-022,Settlement received
+SET-023,3,800.00,INR,2026-09-03,REF-023,Settlement received
+SET-024,4,900.00,INR,2026-09-04,REF-024,Settlement received
+SET-025,5,1000.00,INR,2026-09-05,REF-025,Settlement received
+SET-026,1,1100.00,INR,2026-09-01,REF-026,Settlement received
+SET-027,2,1200.00,INR,2026-09-02,REF-027,Settlement received
+SET-028,3,1300.00,INR,2026-09-03,REF-028,Settlement received
+SET-029,4,1400.00,INR,2026-09-04,REF-029,Settlement received
+SET-030,5,500.00,INR,2026-09-05,REF-030,Settlement received
+SET-031,1,600.00,INR,2026-09-01,REF-031,Settlement received
+SET-032,2,700.00,INR,2026-09-02,REF-032,Settlement received
+SET-033,3,800.00,INR,2026-09-03,REF-033,Settlement received
+SET-034,4,900.00,INR,2026-09-04,REF-034,Settlement received
+SET-035,5,1000.00,INR,2026-09-05,REF-035,Settlement received
+SET-036,1,1100.00,INR,2026-09-01,REF-036,Settlement received
+SET-037,2,1200.00,INR,2026-09-02,REF-037,Settlement received
+SET-038,3,1300.00,INR,2026-09-03,REF-038,Settlement received
+SET-039,4,1400.00,INR,2026-09-04,REF-039,Settlement received
+SET-040,5,500.00,INR,2026-09-05,REF-040,Settlement received
+SET-041,1,600.00,INR,2026-09-01,REF-041,Settlement received
+SET-042,2,700.00,INR,2026-09-02,REF-042,Settlement received
+SET-043,3,800.00,INR,2026-09-03,REF-043,Settlement received
+SET-044,4,900.00,INR,2026-09-04,REF-044,Settlement received
+SET-045,5,1000.00,INR,2026-09-05,REF-045,Settlement received
+SET-046,1,1100.00,INR,2026-09-01,REF-046,Settlement received
+SET-047,2,1200.00,INR,2026-09-02,REF-047,Settlement received
+SET-048,3,1300.00,INR,2026-09-03,REF-048,Settlement received
+SET-049,4,1400.00,INR,2026-09-04,REF-049,Settlement received
+SET-050,5,500.00,INR,2026-09-05,REF-050,Settlement received
+SET-051,1,600.00,INR,2026-09-01,REF-051,Settlement received
+SET-052,2,700.00,INR,2026-09-02,REF-052,Settlement received
+SET-053,3,800.00,INR,2026-09-03,REF-053,Settlement received
+SET-054,4,900.00,INR,2026-09-04,REF-054,Settlement received
+SET-055,1,1249.00,INR,2026-09-10,SETREF-055,Settlement requiring investigation
+SET-056,2,1250.00,INR,2026-09-11,SETREF-056,Settlement requiring investigation
+SET-057,3,1525.00,INR,2026-09-12,SETREF-057,Settlement requiring investigation
+SET-058,4,1575.00,INR,2026-09-13,SETREF-058,Settlement requiring investigation
+SET-059,5,1580.00,INR,2026-09-14,SETREF-059,Settlement requiring investigation
+SET-060,1,1920.00,INR,2026-09-15,SETREF-060,Settlement requiring investigation
