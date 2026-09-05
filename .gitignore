@@ -134,3 +134,7 @@ alembic.ini.bak
 .pdm-build/
 poetry.lock
 uv.lock
+
+# Local Python virtual environments
+.llm-venv/
+.venv/
